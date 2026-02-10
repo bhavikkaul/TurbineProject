@@ -163,7 +163,7 @@ The project includes detailed comparisons:
 
 ## 📜 License
 
-[Add your license here]
+MMIT
 
 ## 👥 Contributing
 
